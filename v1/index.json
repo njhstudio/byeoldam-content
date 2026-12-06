@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "font-bagel-fat-one",
+      "version": 1,
+      "kind": "font",
+      "url": "../packs/font-bagel-fat-one-1.zip",
+      "size": 320917,
+      "sha256": "6638b82b9f773446594924fcdfebf54f7fc928f57ce1d64f15a9351b806b9e12",
+      "title": {
+        "en": "Bubbly font (Bagel Fat One)",
+        "ko": "통통 글꼴 (베이글)"
+      },
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font-black-han-sans",
+      "version": 1,
+      "kind": "font",
+      "url": "../packs/font-black-han-sans-1.zip",
+      "size": 119977,
+      "sha256": "2f3aeb4b62992253d3401b5b9b43f316a23147fbd95e8fed4631e2b01fc38fde",
+      "title": {
+        "en": "Headline font (Black Han Sans)",
+        "ko": "굵은 제목 글꼴 (검은고딕)"
+      },
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font-east-sea-dokdo",
+      "version": 1,
+      "kind": "font",
+      "url": "../packs/font-east-sea-dokdo-1.zip",
+      "size": 697262,
+      "sha256": "81368c047a82ad020a35f544ce80f5256fc565af0f4e249dd224cbd03dadfadb",
+      "title": {
+        "en": "Rough brush font (East Sea Dokdo)",
+        "ko": "거친 붓 글꼴 (동해독도)"
+      },
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font-gaegu",
+      "version": 1,
+      "kind": "font",
+      "url": "../packs/font-gaegu-1.zip",
+      "size": 688421,
+      "sha256": "51b8c75ba7708dd426cb04cf8fd011c3f55b6f098462c1f6bfe57bb67ee2de46",
+      "title": {
+        "en": "Handwriting font (Gaegu)",
+        "ko": "손글씨 글꼴 (Gaegu)"
+      },
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font-gowun-batang",
+      "version": 1,
+      "kind": "font",
+      "url": "../packs/font-gowun-batang-1.zip",
+      "size": 811775,
+      "sha256": "fada2268d8f18b348e2475f78cf6a7099f72d9062475fc8d32e5afeaee105354",
+      "title": {
+        "en": "Classic font (Gowun Batang)",
+        "ko": "명조 글꼴 (고운바탕)"
+      },
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font-gowun-dodum",
+      "version": 1,
+      "kind": "font",
+      "url": "../packs/font-gowun-dodum-1.zip",
+      "size": 335786,
+      "sha256": "4ec322961c6a8ffdde4219f4c709367d6c7e41b5641a3b18a132c68e03de465e",
+      "title": {
+        "en": "Gentle font (Gowun Dodum)",
+        "ko": "고운 돋움 글꼴 (고운돋움)"
+      },
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font-hi-melody",
+      "version": 1,
+      "kind": "font",
+      "url": "../packs/font-hi-melody-1.zip",
+      "size": 234134,
+      "sha256": "c0b86cc9718a5a83ebb288f6d934be89fdea13a9b33e3d152b2d3a2293be86a2",
+      "title": {
+        "en": "Diary font (Hi Melody)",
+        "ko": "일기장 글꼴 (하이멜로디)"
+      },
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font-jua",
+      "version": 1,
+      "kind": "font",
+      "url": "../packs/font-jua-1.zip",
+      "size": 373681,
+      "sha256": "ef0809ba660c0e9fe2476fa1461a7bc10e5a0b4009907b94479dd2a9d32086ef",
+      "title": {
+        "en": "Rounded font (Jua)",
+        "ko": "동글동글 글꼴 (주아)"
+      },
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font-nanum-brush",
+      "version": 1,
+      "kind": "font",
+      "url": "../packs/font-nanum-brush-1.zip",
+      "size": 628095,
+      "sha256": "f4e3b3d9a4c01c8bbe75ca3e56a524bd3b306f4d97efe5662f9b72cd738cc6e8",
+      "title": {
+        "en": "Brush font",
+        "ko": "붓글씨 글꼴"
+      },
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font-nanum-pen",
+      "version": 1,
+      "kind": "font",
+      "url": "../packs/font-nanum-pen-1.zip",
+      "size": 568129,
+      "sha256": "67ea14d33a10b2e26b98da1b9b79ea3a0f04fb4f36faef65be8c3d03d4e93192",
+      "title": {
+        "en": "Pen font",
+        "ko": "펜글씨 글꼴"
+      },
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font-song-myung",
+      "version": 1,
+      "kind": "font",
+      "url": "../packs/font-song-myung-1.zip",
+      "size": 281500,
+      "sha256": "c5240cfe84e6d277c56ce25a901c5227981a50f4bae85dcb586fde400f282faf",
+      "title": {
+        "en": "Old style font (Song Myung)",
+        "ko": "옛 명조 글꼴 (송명)"
+      },
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font-yeon-sung",
+      "version": 1,
+      "kind": "font",
+      "url": "../packs/font-yeon-sung-1.zip",
+      "size": 590835,
+      "sha256": "a10633604484594b2c11913968b31f4564f583a038a7a4091f2fff6fe478152c",
+      "title": {
+        "en": "Soft brush font (Yeon Sung)",
+        "ko": "부드러운 붓 글꼴 (연성)"
+      },
+      "license": "OFL-1.1"
+    }
+  ]
+}
